@@ -2,5 +2,5 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home4/nhskilla/public_html/
-    - /bin/cp -R * $DEPLOYPATH
-    - /bin/cp -f .htaccess $DEPLOYPATH
+    - /bin/cp -rf dist/* $DEPLOYPATH
+    - /bin/cp -f dist/.htaccess $DEPLOYPATH 2>/dev/null || true
