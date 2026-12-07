@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /manage-courses
+
+Sitemap: https://nhskillacademy.com/sitemap.xml
